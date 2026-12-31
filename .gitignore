@@ -1,0 +1,9 @@
+.env
+.env.*
+wp-config.php
+*.log
+*.sql
+*.key
+*.pem
+.DS_Store
+Thumbs.db
