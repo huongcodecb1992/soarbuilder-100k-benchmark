@@ -4,6 +4,7 @@ Reproducible side-by-side benchmark comparing standard WordPress `wp_postmeta` E
 
 - **Website:** [https://soarbuilder.com](https://soarbuilder.com)
 - **Live Sandbox:** [https://demo.soarbuilder.com](https://demo.soarbuilder.com)
+- **80-Second Video Walkthrough:** [https://youtu.be/dq7fd83yrjo](https://youtu.be/dq7fd83yrjo)
 
 ## Why This Exists
 
